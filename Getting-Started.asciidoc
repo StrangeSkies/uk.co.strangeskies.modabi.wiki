@@ -4,7 +4,6 @@
 :numbered:
 :toclevels: 2
 :showtitle:
-:toc-placement: manual
 :encoding: UTF-8
 
 toc::[]
