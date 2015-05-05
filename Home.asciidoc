@@ -1,6 +1,5 @@
 :toc:
 :toclevels: 3
-:numbered:
 :showtitle:
 :encoding: UTF-8
 
