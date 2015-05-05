@@ -35,5 +35,5 @@ New users may want to begin by reading through the link:wiki/Getting-Started[Get
 Modabi does not aim to be the best tool for every job! Here are some reasons you might want to choose other tools:
 
 - Modabi is not in the same class of performance as, for example, JiBX.
-- If you are already using something like DTDs or W3C XML Schema, you may see the validation capabilities provided by the binding rules specified in the link:wiki/Schema-Definition-Format[Schema Definition Format] as a duplication of work, since the two things must be kept in sync.
+- If you are already using something like DTDs or W3C XML Schema, you may see the validation capabilities provided by the binding rules specified in the link:wiki/Schema-Definition-Format[Schema Definition Format] as a duplication of work, since the two things must be kept in sync if you are not willing or able to let go of this legacy.
 - Though we strive to make sure simple use-cases can be expressed in simple terms, having what we feel to be such a flexible system can present a significant learning curve in some cases compared with more well known solutions.
