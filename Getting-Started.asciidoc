@@ -1,8 +1,9 @@
-#Installation
+= Installation
 
 The first step to get started with is setting up the build environment. As an example, we will assume a requirement for XML support. To achieve this, we can either download the [[jars]] we need, modabi-core and modabi-xml, and manually add them to our classpath, or if we are using a build tool which supports Maven artefact resolution we can add the following dependencies to our build:
 
-```xml
+[source,xml]
+----
 <dependency>
 	<groupId>uk.co.strangeskies</groupId>
 	<artifactId>modabi-core</artifactId>
@@ -14,19 +15,20 @@ The first step to get started with is setting up the build environment. As an ex
 	<artifactId>modabi-xml</artifactId>
 	<version>1.0.0</version>
 </dependency>
-```
+----
 
 Users interested in building from source, or making contributions, should check out the [[Developers]] section.
 
-#Loading a Schema
+= Loading a Schema
 
 For now we will start with a simple example just to demonstrate the system in action and to make sure our build environment is set up correctly. The details of the schema definition we use will not be covered to any significant depth here.
 
-##Class Definition
+== Class Definition
 
 First, let's define a simple class to be bound and unbound to and from XML. No special consideration for Modabi needs to be made at this point in the design of the class.
 
-```java
+[source,java]
+----
 package uk.co.strangeskies.modabi.example.person;
 
 public class Person {
@@ -46,13 +48,14 @@ public class Person {
 		return secondName;
 	}
 }
-```
+----
 
-##Schema Definition
+== Schema Definition
 
 Now we need to define a schema so that we can bind and unbind to and from this class.
 
-```xml
+[source,xml]
+----
 <?xml version="1.0" encoding="UTF-8"?>
 <schema xmlns:ex="http://example.modabi.strangeskies.co.uk/2014-01-01/"
 	xmlns="http://schema.modabi.strangeskies.co.uk/2014-01-01/" name="ex:BasicExample">
@@ -66,25 +69,27 @@ Now we need to define a schema so that we can bind and unbind to and from this c
 		</model>
 	</models>
 </schema>
-```
+----
 
-##Data Definition
+== Data Definition
 
 And it's as simple as that, now we're ready to try binding some data! Here is an example of an XML data file which conforms to the schema we just defined. It's clearly too simplistic to be useful in a real-life program, but it is sufficient to serve as an example here.
 
-```xml
+[source,xml]
+----
 <?xml version="1.0" encoding="UTF-8"?>
 <person xmlns="http://example.modabi.strangeskies.co.uk/2014-01-01/">
 	<firstName>Jane</firstName>
 	<secondName>Doe</secondName>
 </person>
-```
+----
 
-##In Action
+== In Action
 
 Now we will create a small main class to test out our new schema definition.
 
-```java
+[source,java]
+----
 package uk.co.strangeskies.modabi.example.person;
 
 import uk.co.strangeskies.modabi.schema.processing.SchemaManager;
@@ -110,8 +115,8 @@ public class PersonTest {
 		System.out.println(person.getFirstName() + ", " + person.getSecondName());
 	}
 }
-```
+----
 
-##Next Steps
+== Next Steps
 
 Now that we have got things up and running, we can start to take a look at some more complex [[Examples]]. Alternatively, we can dive right into the [[Schema Definition Format]] documentation, or the [[API]] documentation.
