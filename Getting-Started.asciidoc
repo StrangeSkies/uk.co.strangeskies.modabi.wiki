@@ -3,6 +3,10 @@
 :showtitle:
 :idprefix:
 :idseparator: -
+:toc-placement: manual
+:encoding: UTF-8
+:title: JSR 354 (Money & Currency) - Specification
+:numbered:
 
 toc::[]
 
