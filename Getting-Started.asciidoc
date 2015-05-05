@@ -1,12 +1,11 @@
 :toc:
-:toclevels: 2
-:showtitle:
 :idprefix:
 :idseparator: -
+:numbered:
+:toclevels: 2
+:showtitle:
 :toc-placement: manual
 :encoding: UTF-8
-:title: JSR 354 (Money & Currency) - Specification
-:numbered:
 
 toc::[]
 
