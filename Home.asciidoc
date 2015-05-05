@@ -1,6 +1,6 @@
-#Modabi
+=Modabi
 
-**Modabi** is a **Mo**dular **Da**ta **Bi**nding library for Java, which aims to provide users with the most flexible and comprehensive feature set possible.
+*Modabi* is a *Mo*dular *Da*ta *Bi*nding library for Java, which aims to provide users with the most flexible and comprehensive feature set possible.
 
 New users may want to begin by reading through the [[Getting Started]] section, looking through some [Examples], or checking out the following features:
 
