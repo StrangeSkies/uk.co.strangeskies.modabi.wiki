@@ -1,7 +1,6 @@
 :toc:
 :toclevels: 2
 :showtitle:
-:Some attr: Some value
 
 toc::[]
 
