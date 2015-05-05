@@ -1,8 +1,6 @@
 :toc:
-:idprefix:
-:idseparator: -
-:numbered:
 :toclevels: 2
+:numbered:
 :showtitle:
 :encoding: UTF-8
 
