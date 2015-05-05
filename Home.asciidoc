@@ -10,7 +10,9 @@ toc::[]
 
 *Modabi* is a *Mo*dular *Da*ta *Bi*nding library for Java, which aims to provide users with the most flexible and comprehensive feature set possible.
 
-New users may want to begin by reading through the link:wiki/Getting-Started[Getting Started] section, looking through some link:wiki/Examples[Examples], or checking out the following features:
+New users may want to begin by reading through the link:wiki/Getting-Started[Getting Started] section, looking through some link:wiki/Examples[Examples], or checking out the following features.
+
+= Features
 
 - Format agnosticism, with link:wiki/Supported-Data-Formats[Supported Data Formats] including XML, YAML and compressed binary blobs out of the box.
 - Binding rules also double as format verification, and are specified through an expressive hierarchical link:wiki/Schema-Definition-Format[Schema Definition Format]...
@@ -27,6 +29,8 @@ New users may want to begin by reading through the link:wiki/Getting-Started[Get
 - link:wiki/Annotation-Processing[Annotation Processing] for automatic generation of schemata directly from class definition.
 - A comprehensive set of link:wiki/Eclipse-Plugins[Eclipse Plugins] for working with schemata, and for developing advanced tooling on top of Modabi. Integration with other tooling environments should also be straightforward.
 - link:wiki/Build-Plugins[Build Plugins] for Gradle and Maven for performing annotation processing and document verification.
+
+= Alternatives
 
 Modabi does not aim to be the best tool for every job! Here are some reasons you might want to choose other tools:
 
