@@ -1,12 +1,12 @@
 :toc:
-:toclevels: 2
+:toclevels: 3
 :numbered:
 :showtitle:
 :encoding: UTF-8
 
 toc::[]
 
-= Installation
+== Installation
 
 The first step to get started with is setting up the build environment. As an example, we will assume a requirement for XML support. To achieve this, we can either download the [[jars]] we need, modabi-core and modabi-xml, and manually add them to our classpath, or if we are using a build tool which supports Maven artefact resolution we can add the following dependencies to our build:
 
@@ -27,11 +27,11 @@ The first step to get started with is setting up the build environment. As an ex
 
 Users interested in building from source, or making contributions, should check out the [[Developers]] section.
 
-= Loading a Schema
+== Loading a Schema
 
 For now we will start with a simple example just to demonstrate the system in action and to make sure our build environment is set up correctly. The details of the schema definition we use will not be covered to any significant depth here.
 
-== Class Definition
+=== Class Definition
 
 First, let's define a simple class to be bound and unbound to and from XML. No special consideration for Modabi needs to be made at this point in the design of the class.
 
@@ -58,7 +58,7 @@ public class Person {
 }
 ----
 
-== Schema Definition
+=== Schema Definition
 
 Now we need to define a schema so that we can bind and unbind to and from this class.
 
@@ -79,7 +79,7 @@ Now we need to define a schema so that we can bind and unbind to and from this c
 </schema>
 ----
 
-== Data Definition
+=== Data Definition
 
 And it's as simple as that, now we're ready to try binding some data! Here is an example of an XML data file which conforms to the schema we just defined. It's clearly too simplistic to be useful in a real-life program, but it is sufficient to serve as an example here.
 
@@ -92,7 +92,7 @@ And it's as simple as that, now we're ready to try binding some data! Here is an
 </person>
 ----
 
-== In Action
+=== In Action
 
 Now we will create a small main class to test out our new schema definition.
 
@@ -125,6 +125,6 @@ public class PersonTest {
 }
 ----
 
-== Next Steps
+=== Next Steps
 
 Now that we have got things up and running, we can start to take a look at some more complex [[Examples]]. Alternatively, we can dive right into the [[Schema Definition Format]] documentation, or the [[API]] documentation.
