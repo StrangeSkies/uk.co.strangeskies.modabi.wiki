@@ -1,6 +1,8 @@
 :toc:
 :toclevels: 2
 :showtitle:
+:idprefix:
+:idseparator: -
 
 toc::[]
 
