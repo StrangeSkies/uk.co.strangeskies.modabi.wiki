@@ -1,11 +1,10 @@
 :toc:
 :toclevels: 2
-:toc-placement: preamble
 :numbered:
 :showtitle:
 :encoding: UTF-8
 
-test
+toc::[]
 
 = Installation
 
