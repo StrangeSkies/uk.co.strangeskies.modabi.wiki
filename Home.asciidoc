@@ -1,6 +1,12 @@
-Welcome to the wiki for Modabi!
+:toc:
+:toclevels: 3
+:numbered:
+:showtitle:
+:encoding: UTF-8
 
-= Modabi
+toc::[]
+
+== Modabi
 
 *Modabi* is a *Mo*dular *Da*ta *Bi*nding library for Java, which aims to provide users with the most flexible and comprehensive feature set possible.
 
