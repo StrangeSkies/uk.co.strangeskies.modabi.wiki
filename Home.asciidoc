@@ -1,4 +1,4 @@
-#Modabi
+=Modabi
 
 *Modabi* is a *Mo*dular *Da*ta *Bi*nding library for Java, which aims to provide users with the most flexible and comprehensive feature set possible.
 
