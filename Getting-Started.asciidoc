@@ -1,4 +1,4 @@
-:tok:
+:toc:
 
 = Installation
 
