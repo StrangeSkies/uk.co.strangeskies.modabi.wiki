@@ -1,10 +1,3 @@
-[source,asciidoc]
-----
-:toc: macro
-
-toc::[]
-----
-
 = Installation
 
 The first step to get started with is setting up the build environment. As an example, we will assume a requirement for XML support. To achieve this, we can either download the [[jars]] we need, modabi-core and modabi-xml, and manually add them to our classpath, or if we are using a build tool which supports Maven artefact resolution we can add the following dependencies to our build:
